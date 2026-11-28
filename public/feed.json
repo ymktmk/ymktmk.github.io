@@ -21,7 +21,17 @@
           "reposts": null,
           "impressions": null
         }
-      ]
+      ],
+      "photo": {
+        "url": "https://ymktmk.github.io/photos/aoshima-miyauchi.jpg",
+        "title": "青島チャーシューねぎ増し（青島食堂宮内駅前店）.jpg",
+        "caption": "青島食堂 宮内駅前店の青島チャーシュー",
+        "label": "系列店の写真",
+        "author": "くろふね",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B3%B6%E3%83%81%E3%83%A3%E3%83%BC%E3%82%B7%E3%83%A5%E3%83%BC%E3%81%AD%E3%81%8E%E5%A2%97%E3%81%97%EF%BC%88%E9%9D%92%E5%B3%B6%E9%A3%9F%E5%A0%82%E5%AE%AE%E5%86%85%E9%A7%85%E5%89%8D%E5%BA%97%EF%BC%89.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "cafe-de-buly-kobe",
@@ -162,7 +172,17 @@
           "reposts": null,
           "impressions": null
         }
-      ]
+      ],
+      "photo": {
+        "url": "https://ymktmk.github.io/photos/triton-shinagawa.jpg",
+        "title": "回転寿司トリトンのマグロ.jpg",
+        "caption": "回転寿司トリトンのマグロ（撮影した支店は出典に記載なし）",
+        "label": "系列の料理写真",
+        "author": "ノボホショコロトソ",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%9B%9E%E8%BB%A2%E5%AF%BF%E5%8F%B8%E3%83%88%E3%83%AA%E3%83%88%E3%83%B3%E3%81%AE%E3%83%9E%E3%82%B0%E3%83%AD.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
     },
     {
       "id": "imekira-hamamatsu",
@@ -708,7 +728,17 @@
           "reposts": null,
           "impressions": null
         }
-      ]
+      ],
+      "photo": {
+        "url": "https://ymktmk.github.io/photos/peacock-alley-osaka.jpg",
+        "title": "WA Osaka PEACOCK ALLEY Clock.jpg",
+        "caption": "ピーコック・アレー大阪のラウンジ時計",
+        "label": "店内写真",
+        "author": "織美左衛門",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:WA_Osaka_PEACOCK_ALLEY_Clock.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "shishimaru-nagoya",
@@ -840,7 +870,17 @@
           "reposts": 256,
           "impressions": 45306
         }
-      ]
+      ],
+      "photo": {
+        "url": "https://ymktmk.github.io/photos/sheraton-miyako-tokyo.jpg",
+        "title": "Sheraton Miyako Hotel Tokyo.JPG",
+        "caption": "シェラトン都ホテル東京の外観",
+        "label": "外観写真",
+        "author": "moore",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sheraton_Miyako_Hotel_Tokyo.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "id": "bambi-coffee",
@@ -1060,7 +1100,17 @@
           "reposts": 90,
           "impressions": 116139
         }
-      ]
+      ],
+      "photo": {
+        "url": "https://ymktmk.github.io/photos/ramen-jiro-mita.jpg",
+        "title": "202308041631 IMG 7669.jpg",
+        "caption": "ラーメン二郎 三田本店のラーメン",
+        "label": "料理写真",
+        "author": "ウィ貴公子",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:202308041631_IMG_7669.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "id": "ramen-korekore-esaka",
@@ -1302,7 +1352,17 @@
           "reposts": 454,
           "impressions": 65394
         }
-      ]
+      ],
+      "photo": {
+        "url": "https://ymktmk.github.io/photos/laduree-shinmarunouchi.jpg",
+        "title": "Macarons from Ladurée on display.jpg",
+        "caption": "ラデュレのマカロン（パリ店で撮影）",
+        "label": "系列店の写真",
+        "author": "Michal Osmenda",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macarons_from_Ladur%C3%A9e_on_display.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "id": "kintaro-okinawa-soba",
