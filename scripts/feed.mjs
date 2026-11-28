@@ -102,7 +102,10 @@ export async function updateFeed(feed, now, fetcher = fetch) {
       impressions: null, checkedAt: null, metricsSource: null,
     });
     venue.posts.sort((a, b) => b.date.localeCompare(a.date));
-    venue.posts = venue.posts.slice(0, 30);
+    const reviewed = venue.posts.find(item => item.foodPhoto === true);
+    const recent = venue.posts.slice(0, 30);
+    if (reviewed && !recent.includes(reviewed)) recent[recent.length - 1] = reviewed;
+    venue.posts = recent;
   }
   if (confirmed.length) {
     feed.updatedAt = tokyoDay(now);

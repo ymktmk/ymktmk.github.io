@@ -19,7 +19,8 @@
           "metricsSource": null,
           "likes": null,
           "reposts": null,
-          "impressions": null
+          "impressions": null,
+          "foodPhoto": true
         }
       ]
     },
@@ -41,7 +42,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-28-am/#p-2126184583419027611",
           "likes": 2236,
           "reposts": 407,
-          "impressions": 86790
+          "impressions": 86790,
+          "foodPhoto": true
         }
       ]
     },
@@ -64,6 +66,16 @@
           "likes": 1323,
           "reposts": 69,
           "impressions": 56187
+        },
+        {
+          "url": "https://x.com/__nmsk13/status/2104906788411998467",
+          "date": "2026-09-29",
+          "likes": null,
+          "reposts": null,
+          "impressions": null,
+          "checkedAt": null,
+          "metricsSource": null,
+          "foodPhoto": true
         }
       ]
     },
@@ -85,7 +97,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-28-am/#p-2126222409586094290",
           "likes": 1599,
           "reposts": 173,
-          "impressions": 58710
+          "impressions": 58710,
+          "foodPhoto": true
         }
       ]
     },
@@ -116,7 +129,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-24-am/#p-2124812199910596633",
           "likes": 3852,
           "reposts": 725,
-          "impressions": 161728
+          "impressions": 161728,
+          "foodPhoto": true
         }
       ]
     },
@@ -138,7 +152,8 @@
           "metricsSource": null,
           "likes": null,
           "reposts": null,
-          "impressions": null
+          "impressions": null,
+          "foodPhoto": true
         }
       ]
     },
@@ -160,7 +175,8 @@
           "metricsSource": null,
           "likes": null,
           "reposts": null,
-          "impressions": null
+          "impressions": null,
+          "foodPhoto": true
         }
       ]
     },
@@ -182,7 +198,8 @@
           "metricsSource": null,
           "likes": null,
           "reposts": null,
-          "impressions": null
+          "impressions": null,
+          "foodPhoto": true
         }
       ]
     },
@@ -204,7 +221,8 @@
           "metricsSource": null,
           "likes": null,
           "reposts": null,
-          "impressions": null
+          "impressions": null,
+          "foodPhoto": true
         }
       ]
     },
@@ -226,7 +244,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-27-am/#p-2125903443076501683",
           "likes": 1052,
           "reposts": 48,
-          "impressions": 47060
+          "impressions": 47060,
+          "foodPhoto": true
         }
       ]
     },
@@ -248,7 +267,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-27-am/#p-2125821131211038749",
           "likes": 2435,
           "reposts": 747,
-          "impressions": 217352
+          "impressions": 217352,
+          "foodPhoto": true
         }
       ]
     },
@@ -292,7 +312,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-26-pm/#p-2125549491579482470",
           "likes": 3445,
           "reposts": 438,
-          "impressions": 135026
+          "impressions": 135026,
+          "foodPhoto": true
         }
       ]
     },
@@ -314,7 +335,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-26-am/#p-2125464976727085429",
           "likes": 3083,
           "reposts": 376,
-          "impressions": 188253
+          "impressions": 188253,
+          "foodPhoto": true
         }
       ]
     },
@@ -336,7 +358,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-26-am/#p-2125507471305490753",
           "likes": 1237,
           "reposts": 244,
-          "impressions": 54178
+          "impressions": 54178,
+          "foodPhoto": true
         },
         {
           "url": "https://x.com/mocho817/status/2124131194719879366",
@@ -367,7 +390,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-26-pm/#p-2125571917692453271",
           "likes": 3038,
           "reposts": 600,
-          "impressions": 127963
+          "impressions": 127963,
+          "foodPhoto": true
         }
       ]
     },
@@ -389,7 +413,8 @@
           "metricsSource": null,
           "likes": null,
           "reposts": null,
-          "impressions": null
+          "impressions": null,
+          "foodPhoto": true
         }
       ]
     },
@@ -411,7 +436,8 @@
           "metricsSource": null,
           "likes": null,
           "reposts": null,
-          "impressions": null
+          "impressions": null,
+          "foodPhoto": true
         }
       ]
     },
@@ -433,7 +459,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-26-pm/#p-2125431789661606321",
           "likes": 1249,
           "reposts": 61,
-          "impressions": 5008
+          "impressions": 5008,
+          "foodPhoto": true
         }
       ]
     },
@@ -455,7 +482,8 @@
           "metricsSource": null,
           "likes": null,
           "reposts": null,
-          "impressions": null
+          "impressions": null,
+          "foodPhoto": true
         }
       ]
     },
@@ -477,7 +505,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-24-am/#p-2124709248059969558",
           "likes": 1326,
           "reposts": 64,
-          "impressions": 139150
+          "impressions": 139150,
+          "foodPhoto": true
         }
       ]
     },
@@ -508,7 +537,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-18-pm/#p-2122614725070721438",
           "likes": 2426,
           "reposts": 277,
-          "impressions": 287280
+          "impressions": 287280,
+          "foodPhoto": true
         }
       ]
     },
@@ -530,7 +560,8 @@
           "metricsSource": null,
           "likes": null,
           "reposts": null,
-          "impressions": null
+          "impressions": null,
+          "foodPhoto": true
         }
       ]
     },
@@ -552,7 +583,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-24-am/#p-2124682508096921777",
           "likes": 2877,
           "reposts": 169,
-          "impressions": 35784
+          "impressions": 35784,
+          "foodPhoto": true
         }
       ]
     },
@@ -574,7 +606,8 @@
           "metricsSource": null,
           "likes": null,
           "reposts": null,
-          "impressions": null
+          "impressions": null,
+          "foodPhoto": true
         }
       ]
     },
@@ -596,7 +629,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-24-pm/#p-2124836123797291339",
           "likes": 1315,
           "reposts": 129,
-          "impressions": 612410
+          "impressions": 612410,
+          "foodPhoto": true
         }
       ]
     },
@@ -618,7 +652,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-23-am/#p-2124480680709210503",
           "likes": 1188,
           "reposts": 329,
-          "impressions": 50633
+          "impressions": 50633,
+          "foodPhoto": true
         }
       ]
     },
@@ -640,7 +675,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-23-pm/#p-2124330246401098074",
           "likes": 2468,
           "reposts": 126,
-          "impressions": 183365
+          "impressions": 183365,
+          "foodPhoto": true
         }
       ]
     },
@@ -662,7 +698,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-23-am/#p-2124477321788981324",
           "likes": 1099,
           "reposts": 77,
-          "impressions": 55986
+          "impressions": 55986,
+          "foodPhoto": true
         }
       ]
     },
@@ -684,7 +721,8 @@
           "metricsSource": null,
           "likes": null,
           "reposts": null,
-          "impressions": null
+          "impressions": null,
+          "foodPhoto": true
         }
       ]
     },
@@ -706,20 +744,10 @@
           "metricsSource": null,
           "likes": null,
           "reposts": null,
-          "impressions": null
+          "impressions": null,
+          "foodPhoto": true
         }
-      ],
-      "photo": {
-        "url": "https://ymktmk.github.io/photos/peacock-alley-osaka.jpg",
-        "title": "WA Osaka PEACOCK ALLEY Clock.jpg",
-        "caption": "ピーコック・アレー大阪のラウンジ時計",
-        "label": "店内写真",
-        "author": "織美左衛門",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:WA_Osaka_PEACOCK_ALLEY_Clock.jpg",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "venueId": "peacock-alley-osaka"
-      }
+      ]
     },
     {
       "id": "shishimaru-nagoya",
@@ -739,7 +767,8 @@
           "metricsSource": null,
           "likes": null,
           "reposts": null,
-          "impressions": null
+          "impressions": null,
+          "foodPhoto": true
         }
       ]
     },
@@ -761,7 +790,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-23-pm/#p-2124340398042886572",
           "likes": 3501,
           "reposts": 194,
-          "impressions": 206541
+          "impressions": 206541,
+          "foodPhoto": true
         }
       ]
     },
@@ -783,7 +813,8 @@
           "metricsSource": null,
           "likes": null,
           "reposts": null,
-          "impressions": null
+          "impressions": null,
+          "foodPhoto": true
         }
       ]
     },
@@ -806,6 +837,16 @@
           "likes": 783,
           "reposts": 118,
           "impressions": 111639
+        },
+        {
+          "url": "https://x.com/89kazu123/status/2114205867340091529",
+          "date": "2026-10-25",
+          "likes": null,
+          "reposts": null,
+          "impressions": null,
+          "checkedAt": null,
+          "metricsSource": null,
+          "foodPhoto": true
         }
       ]
     },
@@ -827,7 +868,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-22-pm/#p-2124046549336670669",
           "likes": 1019,
           "reposts": 125,
-          "impressions": 50366
+          "impressions": 50366,
+          "foodPhoto": true
         }
       ]
     },
@@ -849,20 +891,10 @@
           "metricsSource": "https://imabazu.com/food/2026-11-22-am/#p-2124133907125899410",
           "likes": 1413,
           "reposts": 256,
-          "impressions": 45306
+          "impressions": 45306,
+          "foodPhoto": true
         }
-      ],
-      "photo": {
-        "url": "https://ymktmk.github.io/photos/sheraton-miyako-tokyo.jpg",
-        "title": "Sheraton Miyako Hotel Tokyo.JPG",
-        "caption": "シェラトン都ホテル東京の外観",
-        "label": "外観写真",
-        "author": "moore",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sheraton_Miyako_Hotel_Tokyo.JPG",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "venueId": "sheraton-miyako-tokyo"
-      }
+      ]
     },
     {
       "id": "bambi-coffee",
@@ -882,7 +914,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-21-am/#p-2123450421532651562",
           "likes": 1847,
           "reposts": 103,
-          "impressions": 58568
+          "impressions": 58568,
+          "foodPhoto": true
         }
       ]
     },
@@ -904,7 +937,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-21-am/#p-2123706488640393425",
           "likes": 4744,
           "reposts": 561,
-          "impressions": 201592
+          "impressions": 201592,
+          "foodPhoto": true
         }
       ]
     },
@@ -926,7 +960,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-21-am/#p-2123611086767399011",
           "likes": 557,
           "reposts": 270,
-          "impressions": 3562
+          "impressions": 3562,
+          "foodPhoto": true
         }
       ]
     },
@@ -948,7 +983,8 @@
           "metricsSource": null,
           "likes": null,
           "reposts": null,
-          "impressions": null
+          "impressions": null,
+          "foodPhoto": true
         }
       ]
     },
@@ -970,7 +1006,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-20-pm/#p-2123336061963370992",
           "likes": 1067,
           "reposts": 59,
-          "impressions": 3974
+          "impressions": 3974,
+          "foodPhoto": true
         }
       ]
     },
@@ -992,7 +1029,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-20-am/#p-2123267437152071884",
           "likes": 2385,
           "reposts": 248,
-          "impressions": 259384
+          "impressions": 259384,
+          "foodPhoto": true
         }
       ]
     },
@@ -1014,7 +1052,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-20-am/#p-2123238603925135401",
           "likes": 500,
           "reposts": 48,
-          "impressions": 12920
+          "impressions": 12920,
+          "foodPhoto": true
         }
       ]
     },
@@ -1036,7 +1075,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-19-am/#p-2123007044861194450",
           "likes": 1200,
           "reposts": 141,
-          "impressions": 57107
+          "impressions": 57107,
+          "foodPhoto": true
         }
       ]
     },
@@ -1058,7 +1098,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-19-am/#p-2122939044078452823",
           "likes": 1385,
           "reposts": 268,
-          "impressions": 148170
+          "impressions": 148170,
+          "foodPhoto": true
         }
       ]
     },
@@ -1080,7 +1121,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-19-am/#p-2122816160693719048",
           "likes": 1714,
           "reposts": 90,
-          "impressions": 116139
+          "impressions": 116139,
+          "foodPhoto": true
         }
       ],
       "photo": {
@@ -1113,7 +1155,8 @@
           "metricsSource": null,
           "likes": null,
           "reposts": null,
-          "impressions": null
+          "impressions": null,
+          "foodPhoto": true
         }
       ]
     },
@@ -1135,7 +1178,8 @@
           "metricsSource": null,
           "likes": null,
           "reposts": null,
-          "impressions": null
+          "impressions": null,
+          "foodPhoto": true
         }
       ]
     },
@@ -1157,7 +1201,8 @@
           "metricsSource": null,
           "likes": null,
           "reposts": null,
-          "impressions": null
+          "impressions": null,
+          "foodPhoto": true
         }
       ]
     },
@@ -1180,6 +1225,16 @@
           "likes": 1791,
           "reposts": 363,
           "impressions": 83422
+        },
+        {
+          "url": "https://x.com/iiia_ibnn/status/2115098445916799323",
+          "date": "2026-10-28",
+          "likes": null,
+          "reposts": null,
+          "impressions": null,
+          "checkedAt": null,
+          "metricsSource": null,
+          "foodPhoto": true
         }
       ]
     },
@@ -1223,7 +1278,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-18-am/#p-2122588373546353039",
           "likes": 1073,
           "reposts": 105,
-          "impressions": 33950
+          "impressions": 33950,
+          "foodPhoto": true
         }
       ]
     },
@@ -1245,7 +1301,8 @@
           "metricsSource": null,
           "likes": null,
           "reposts": null,
-          "impressions": null
+          "impressions": null,
+          "foodPhoto": true
         }
       ]
     },
@@ -1267,7 +1324,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-18-am/#p-2122641179242303910",
           "likes": 1897,
           "reposts": 271,
-          "impressions": 119514
+          "impressions": 119514,
+          "foodPhoto": true
         }
       ]
     },
@@ -1290,6 +1348,16 @@
           "likes": null,
           "reposts": null,
           "impressions": null
+        },
+        {
+          "url": "https://x.com/ryo_s888/status/2087410718752768011",
+          "date": "2026-08-12",
+          "likes": null,
+          "reposts": null,
+          "impressions": null,
+          "checkedAt": null,
+          "metricsSource": null,
+          "foodPhoto": true
         }
       ]
     },
@@ -1311,7 +1379,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-17-am/#p-2122177961302597891",
           "likes": 1181,
           "reposts": 143,
-          "impressions": 57487
+          "impressions": 57487,
+          "foodPhoto": true
         }
       ]
     },
@@ -1333,7 +1402,8 @@
           "metricsSource": "https://imabazu.com/food/2026-11-17-am/#p-2122279108046663979",
           "likes": 1158,
           "reposts": 454,
-          "impressions": 65394
+          "impressions": 65394,
+          "foodPhoto": true
         }
       ]
     },
@@ -1355,7 +1425,8 @@
           "metricsSource": null,
           "likes": null,
           "reposts": null,
-          "impressions": null
+          "impressions": null,
+          "foodPhoto": true
         }
       ]
     }

@@ -1,0 +1,10 @@
+:root {
+  background: #fbf8f2;
+  color: #241910;
+  color-scheme: light;
+  font: 15px/1.6 system-ui, sans-serif;
+}
+
+body { margin: 0; }
+main { margin: 0 auto; max-width: 550px; padding: 0 12px; }
+a { color: #a13420; text-underline-offset: 0.2em; }

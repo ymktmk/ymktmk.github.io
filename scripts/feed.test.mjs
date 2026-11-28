@@ -32,3 +32,20 @@ test('only an original X post about the matching branch is added, and never twic
   assert.equal(wrongPlace.added + sponsorship.added, 0);
 });
 
+test('keeps a reviewed food photo when 30 newer posts are present', async () => {
+  const feed = structuredClone(seed);
+  const venue = feed.venues[0];
+  const reviewed = { ...venue.posts[0], date: '2026-08-01', foodPhoto: true };
+  venue.posts = [
+    ...Array.from({ length: 29 }, (_, i) => ({
+      url: 'https://x.com/a/status/' + (2125500000000000000n + BigInt(i)),
+      date: '2026-11-26',
+    })),
+    reviewed,
+  ];
+  await updateFeed(feed, now, response('秋葉原のOrielleでパンケーキ'));
+  assert.equal(venue.posts.length, 30);
+  assert.equal(venue.posts[0].url, post);
+  assert.equal(venue.posts[0].foodPhoto, undefined);
+  assert.equal(venue.posts.at(-1), reviewed);
+});
