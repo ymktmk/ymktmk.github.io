@@ -1,0 +1,1330 @@
+{
+  "updatedAt": "2026-11-28",
+  "venues": [
+    {
+      "id": "aoshima-miyauchi",
+      "name": "青島食堂 宮内店",
+      "prefecture": "新潟県",
+      "area": "長岡・宮内",
+      "category": "ラーメン",
+      "dish": "青島チャーシュー",
+      "summary": "長岡の生姜しょうゆラーメン。宮内店でチャーシュー麺を食べた投稿です。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/nog12451/status/2126055701713981840",
+          "date": "2026-11-27",
+          "checkedAt": null,
+          "metricsSource": null,
+          "likes": null,
+          "reposts": null,
+          "impressions": null
+        }
+      ]
+    },
+    {
+      "id": "cafe-de-buly-kobe",
+      "name": "CAFÉ OFFICINE UNIVERSELLE BULY",
+      "prefecture": "兵庫県",
+      "area": "神戸",
+      "category": "カフェ",
+      "dish": "ピスタチオのケーキ",
+      "summary": "ビュリーのショップに併設する神戸のカフェ。投稿ではピスタチオの生菓子が紹介されました。",
+      "address": "兵庫県神戸市中央区三宮町3-6-1 神戸BAL ANNEX 1F",
+      "official": "https://www.bal-bldg.com/kobe/shop/cafe_officine_universelle_buly/",
+      "posts": [
+        {
+          "url": "https://x.com/omura_mg/status/2126184583419027611",
+          "date": "2026-11-27",
+          "checkedAt": "2026-11-28",
+          "metricsSource": "https://imabazu.com/food/2026-11-28-am/#p-2126184583419027611",
+          "likes": 2236,
+          "reposts": 407,
+          "impressions": 86790
+        }
+      ]
+    },
+    {
+      "id": "fukadaso-cafe",
+      "name": "fukadaso CAFE",
+      "prefecture": "東京都",
+      "area": "清澄白河",
+      "category": "カフェ",
+      "dish": "パンケーキ",
+      "summary": "清澄白河でパンケーキを楽しんだ投稿。清澄白河の街歩きにも立ち寄りやすいカフェです。",
+      "address": null,
+      "official": "https://fukadaso.com/",
+      "posts": [
+        {
+          "url": "https://x.com/__nmsk13/status/2126287923893108767",
+          "date": "2026-11-27",
+          "checkedAt": "2026-11-28",
+          "metricsSource": "https://imabazu.com/food/2026-11-28-am/#p-2126287923893108767",
+          "likes": 1323,
+          "reposts": 69,
+          "impressions": 56187
+        }
+      ]
+    },
+    {
+      "id": "omille-shinmachi",
+      "name": "O’mille 新町店",
+      "prefecture": "大阪府",
+      "area": "四ツ橋",
+      "category": "カフェ",
+      "dish": "クリスマスのパンケーキ",
+      "summary": "新町のカフェで楽しむ季節のパンケーキ。メニューの提供期間は店舗で確認できます。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/abi_chan__/status/2126222409586094290",
+          "date": "2026-11-27",
+          "checkedAt": "2026-11-28",
+          "metricsSource": "https://imabazu.com/food/2026-11-28-am/#p-2126222409586094290",
+          "likes": 1599,
+          "reposts": 173,
+          "impressions": 58710
+        }
+      ]
+    },
+    {
+      "id": "orielle-akihabara",
+      "name": "Orielle",
+      "prefecture": "東京都",
+      "area": "秋葉原",
+      "category": "カフェ",
+      "dish": "シフォンケーキ",
+      "summary": "秋葉原のカフェでシフォンケーキを食べた投稿。店舗公式ではパンケーキなどの季節メニューも案内されています。",
+      "address": null,
+      "official": "https://orielle.cafe/",
+      "posts": [
+        {
+          "url": "https://x.com/PancakesToshi/status/2126149657730691106",
+          "date": "2026-11-27",
+          "likes": null,
+          "reposts": null,
+          "impressions": null,
+          "checkedAt": null,
+          "metricsSource": null
+        },
+        {
+          "url": "https://x.com/sky_ll25/status/2124812199910596633",
+          "date": "2026-11-23",
+          "checkedAt": "2026-11-24",
+          "metricsSource": "https://imabazu.com/food/2026-11-24-am/#p-2124812199910596633",
+          "likes": 3852,
+          "reposts": 725,
+          "impressions": 161728
+        }
+      ]
+    },
+    {
+      "id": "saimi-sapporo",
+      "name": "麺屋 彩未",
+      "prefecture": "北海道",
+      "area": "札幌・美園",
+      "category": "ラーメン",
+      "dish": "味噌ラーメン",
+      "summary": "札幌・美園で味噌ラーメンを楽しんだ投稿。縮れ麺と味噌スープが紹介されています。",
+      "address": "北海道札幌市豊平区美園10条5-3-12",
+      "official": "https://www.menya-saimi.com/",
+      "posts": [
+        {
+          "url": "https://x.com/tsakurai1215/status/2126179901061709861",
+          "date": "2026-11-27",
+          "checkedAt": null,
+          "metricsSource": null,
+          "likes": null,
+          "reposts": null,
+          "impressions": null
+        }
+      ]
+    },
+    {
+      "id": "triton-shinagawa",
+      "name": "回転寿し トリトン アトレ品川店",
+      "prefecture": "東京都",
+      "area": "品川",
+      "category": "寿司",
+      "dish": "まぐろと貝の寿司",
+      "summary": "品川のトリトンを訪れ、まぐろや貝類の感想を紹介した投稿です。",
+      "address": null,
+      "official": "https://toriton-kita1.jp/archives/shop/%E3%82%A2%E3%83%88%E3%83%AC%E5%93%81%E5%B7%9D%E5%BA%97",
+      "posts": [
+        {
+          "url": "https://x.com/sakazakitokyo/status/2126243086997274965",
+          "date": "2026-11-27",
+          "checkedAt": null,
+          "metricsSource": null,
+          "likes": null,
+          "reposts": null,
+          "impressions": null
+        }
+      ]
+    },
+    {
+      "id": "imekira-hamamatsu",
+      "name": "イメキラ",
+      "prefecture": "静岡県",
+      "area": "浜松",
+      "category": "ラーメン",
+      "dish": "しおチャーシュー",
+      "summary": "浜松市中央区で、あっさりした塩ラーメンを食べた投稿です。",
+      "address": "静岡県浜松市中央区東町55",
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/mY74qh8dlFu1YX3/status/2125794068680814685",
+          "date": "2026-11-26",
+          "checkedAt": null,
+          "metricsSource": null,
+          "likes": null,
+          "reposts": null,
+          "impressions": null
+        }
+      ]
+    },
+    {
+      "id": "komaru-sendai",
+      "name": "仙台コマル飯店",
+      "prefecture": "宮城県",
+      "area": "仙台・錦町",
+      "category": "中華料理",
+      "dish": "仙台麻婆まぜそば",
+      "summary": "仙台・錦町で四川風の麻婆豆腐をのせたまぜそばを食べた投稿です。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/MoNo20886326/status/2125842555158077614",
+          "date": "2026-11-26",
+          "checkedAt": null,
+          "metricsSource": null,
+          "likes": null,
+          "reposts": null,
+          "impressions": null
+        }
+      ]
+    },
+    {
+      "id": "mame-tokyo",
+      "name": "MAME Tokyo",
+      "prefecture": "東京都",
+      "area": "千駄ヶ谷",
+      "category": "カフェ",
+      "dish": "スペシャルティコーヒー",
+      "summary": "スイス発のコーヒー店。千駄ヶ谷店でコーヒーを楽しんだ投稿です。",
+      "address": null,
+      "official": "https://mame.coffee/pages/cafes",
+      "posts": [
+        {
+          "url": "https://x.com/taguttyyy/status/2125903443076501683",
+          "date": "2026-11-26",
+          "checkedAt": "2026-11-27",
+          "metricsSource": "https://imabazu.com/food/2026-11-27-am/#p-2125903443076501683",
+          "likes": 1052,
+          "reposts": 48,
+          "impressions": 47060
+        }
+      ]
+    },
+    {
+      "id": "ramen-jiro-matsumoto",
+      "name": "ラーメン二郎 松本店",
+      "prefecture": "長野県",
+      "area": "松本",
+      "category": "ラーメン",
+      "dish": "ラーメン",
+      "summary": "11月26日の開店初日に食べた一杯のレポート。営業案内は来店前に確認を。",
+      "address": "長野県松本市中央1-27-15",
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/tabetaiosushi/status/2125821131211038749",
+          "date": "2026-11-26",
+          "checkedAt": "2026-11-27",
+          "metricsSource": "https://imabazu.com/food/2026-11-27-am/#p-2125821131211038749",
+          "likes": 2435,
+          "reposts": 747,
+          "impressions": 217352
+        }
+      ]
+    },
+    {
+      "id": "umisato-shibuya",
+      "name": "ウミサト",
+      "prefecture": "東京都",
+      "area": "渋谷",
+      "category": "定食",
+      "dish": "ゴマぶり定食",
+      "summary": "渋谷の並木橋近くで魚の定食を楽しめる店。投稿ではゴマぶりのほか、日替わり定食や塩サバと唐揚げの定食にも触れています。",
+      "address": "東京都渋谷区渋谷3-6-18 第4矢木ビル B1F",
+      "official": "https://www.qoll-japan.com/umisato/umisato-shibuya/",
+      "posts": [
+        {
+          "url": "https://x.com/pcefancom/status/2125797369837133870",
+          "date": "2026-11-26",
+          "checkedAt": "2026-11-27",
+          "metricsSource": "https://imabazu.com/food/2026-11-27-am/#p-2125797369837133870",
+          "likes": 2155,
+          "reposts": 174,
+          "impressions": 196621
+        }
+      ]
+    },
+    {
+      "id": "enokitei",
+      "name": "えの木てい 本店",
+      "prefecture": "神奈川県",
+      "area": "横浜山手",
+      "category": "カフェ",
+      "dish": "洋菓子とティータイム",
+      "summary": "横浜山手の洋館カフェ。投稿ではクリスマスの時季の店内とテラスが紹介されています。",
+      "address": null,
+      "official": "https://www.enokitei.co.jp/shopinfo/",
+      "posts": [
+        {
+          "url": "https://x.com/sd__6/status/2125549491579482470",
+          "date": "2026-11-25",
+          "checkedAt": "2026-11-26",
+          "metricsSource": "https://imabazu.com/food/2026-11-26-pm/#p-2125549491579482470",
+          "likes": 3445,
+          "reposts": 438,
+          "impressions": 135026
+        }
+      ]
+    },
+    {
+      "id": "il-bacaro-shinjuku",
+      "name": "イル・バーカロ",
+      "prefecture": "東京都",
+      "area": "新宿三丁目",
+      "category": "イタリア料理",
+      "dish": "ヴェネツィアの小皿料理",
+      "summary": "イカ墨料理やタラを使う小皿など、ヴェネツィアのバーカロを思わせる料理が紹介されました。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/majyokkorei/status/2125464976727085429",
+          "date": "2026-11-25",
+          "checkedAt": "2026-11-26",
+          "metricsSource": "https://imabazu.com/food/2026-11-26-am/#p-2125464976727085429",
+          "likes": 3083,
+          "reposts": 376,
+          "impressions": 188253
+        }
+      ]
+    },
+    {
+      "id": "kika-kitaikebukuro",
+      "name": "希香（kika）",
+      "prefecture": "東京都",
+      "area": "北池袋",
+      "category": "カフェ",
+      "dish": "クリスマスプレート",
+      "summary": "北池袋のカフェで提供された、季節のクリスマスプレートの投稿です。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/I6I6SUKIDA/status/2125507471305490753",
+          "date": "2026-11-25",
+          "checkedAt": "2026-11-26",
+          "metricsSource": "https://imabazu.com/food/2026-11-26-am/#p-2125507471305490753",
+          "likes": 1237,
+          "reposts": 244,
+          "impressions": 54178
+        },
+        {
+          "url": "https://x.com/mocho817/status/2124131194719879366",
+          "date": "2026-11-21",
+          "checkedAt": "2026-11-22",
+          "metricsSource": "https://imabazu.com/food/2026-11-22-pm/#p-2124131194719879366",
+          "likes": 1659,
+          "reposts": 319,
+          "impressions": 86414
+        }
+      ]
+    },
+    {
+      "id": "kobe-scones-night",
+      "name": "神戸スコーンズ ナイトカフェ",
+      "prefecture": "兵庫県",
+      "area": "三宮",
+      "category": "カフェ",
+      "dish": "スコーン",
+      "summary": "三宮の夜カフェ。複数の味から選べるスコーンが紹介されました。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/taka0190a_io/status/2125571917692453271",
+          "date": "2026-11-25",
+          "checkedAt": "2026-11-26",
+          "metricsSource": "https://imabazu.com/food/2026-11-26-pm/#p-2125571917692453271",
+          "likes": 3038,
+          "reposts": 600,
+          "impressions": 127963
+        }
+      ]
+    },
+    {
+      "id": "meiryuken-kurume",
+      "name": "明龍軒",
+      "prefecture": "福岡県",
+      "area": "久留米・宮ノ陣",
+      "category": "ラーメン",
+      "dish": "久留米ラーメン",
+      "summary": "西鉄甘木線の学校前駅近くにある、久留米ラーメンの店へ再訪した投稿です。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/nsan333/status/2125361342358118449",
+          "date": "2026-11-25",
+          "checkedAt": null,
+          "metricsSource": null,
+          "likes": null,
+          "reposts": null,
+          "impressions": null
+        }
+      ]
+    },
+    {
+      "id": "shianbashi-ramen",
+      "name": "思案橋ラーメン",
+      "prefecture": "長崎県",
+      "area": "長崎・思案橋",
+      "category": "ちゃんぽん",
+      "dish": "バクダンちゃんぽん",
+      "summary": "思案橋で、にんにくの利いたちゃんぽんを食べた投稿です。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/azu_nero/status/2125436745751855441",
+          "date": "2026-11-25",
+          "checkedAt": null,
+          "metricsSource": null,
+          "likes": null,
+          "reposts": null,
+          "impressions": null
+        }
+      ]
+    },
+    {
+      "id": "syusennin-matsuyama",
+      "name": "G-MEN AGENT 周旋人",
+      "prefecture": "愛媛県",
+      "area": "松山",
+      "category": "ラーメン",
+      "dish": "大豚野郎",
+      "summary": "松山で「大豚野郎」を野菜増しで食べた投稿です。移転後の店舗所在地をご確認ください。",
+      "address": null,
+      "official": "https://x.com/syusennin",
+      "posts": [
+        {
+          "url": "https://x.com/takahanaya56/status/2125431789661606321",
+          "date": "2026-11-25",
+          "checkedAt": "2026-11-26",
+          "metricsSource": "https://imabazu.com/food/2026-11-26-pm/#p-2125431789661606321",
+          "likes": 1249,
+          "reposts": 61,
+          "impressions": 5008
+        }
+      ]
+    },
+    {
+      "id": "wanwanken-aizumi",
+      "name": "王王軒",
+      "prefecture": "徳島県",
+      "area": "藍住町",
+      "category": "ラーメン",
+      "dish": "徳島ラーメン",
+      "summary": "藍住町で茶系の豚骨しょうゆラーメンと煮卵を楽しんだ投稿です。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/always_rain3/status/2125550690621866173",
+          "date": "2026-11-25",
+          "checkedAt": null,
+          "metricsSource": null,
+          "likes": null,
+          "reposts": null,
+          "impressions": null
+        }
+      ]
+    },
+    {
+      "id": "higekan-jimbocho",
+      "name": "ひげ勘",
+      "prefecture": "東京都",
+      "area": "神保町",
+      "category": "海鮮",
+      "dish": "アジのたたき",
+      "summary": "神保町のランチで、アジのたたきとごはんを楽しんだ投稿です。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/ore_meshi29/status/2124709248059969558",
+          "date": "2026-11-23",
+          "checkedAt": "2026-11-24",
+          "metricsSource": "https://imabazu.com/food/2026-11-24-am/#p-2124709248059969558",
+          "likes": 1326,
+          "reposts": 64,
+          "impressions": 139150
+        }
+      ]
+    },
+    {
+      "id": "mandarin-oriental-gourmet",
+      "name": "ザ マンダリン オリエンタル グルメショップ",
+      "prefecture": "東京都",
+      "area": "日本橋",
+      "category": "カフェ",
+      "dish": "エッグタルトとマカロン",
+      "summary": "日本橋のホテルのグルメショップ。投稿ではお茶、エッグタルトとマカロンを紹介しています。",
+      "address": null,
+      "official": "https://www.mandarinoriental.com/ja/tokyo/nihonbashi/dine/the-mandarin-oriental-gourmet-shop",
+      "posts": [
+        {
+          "url": "https://x.com/nyasu700/status/2124815179393400844",
+          "date": "2026-11-23",
+          "checkedAt": "2026-11-24",
+          "metricsSource": "https://imabazu.com/food/2026-11-24-pm/#p-2124815179393400844",
+          "likes": 1390,
+          "reposts": 114,
+          "impressions": 41386
+        },
+        {
+          "url": "https://x.com/_himix_x/status/2122614725070721438",
+          "date": "2026-11-17",
+          "checkedAt": "2026-11-18",
+          "metricsSource": "https://imabazu.com/food/2026-11-18-pm/#p-2122614725070721438",
+          "likes": 2426,
+          "reposts": 277,
+          "impressions": 287280
+        }
+      ]
+    },
+    {
+      "id": "maruwa-haruta",
+      "name": "つけ麺丸和 春田本店",
+      "prefecture": "愛知県",
+      "area": "名古屋・春田",
+      "category": "つけ麺",
+      "dish": "丸和カレーつけ麺",
+      "summary": "名古屋市中川区の春田本店で、カレーのつけ汁を楽しんだ投稿です。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/nagoyaramensuki/status/2124838283083727320",
+          "date": "2026-11-23",
+          "checkedAt": null,
+          "metricsSource": null,
+          "likes": null,
+          "reposts": null,
+          "impressions": null
+        }
+      ]
+    },
+    {
+      "id": "murari-cafe",
+      "name": "murari. cafe",
+      "prefecture": "東京都",
+      "area": "氷川台",
+      "category": "カフェ",
+      "dish": "朝のカフェ",
+      "summary": "氷川台にあるカフェを紹介した投稿。自然光が入る店内と朝からの営業に触れています。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/shinorinatbs/status/2124682508096921777",
+          "date": "2026-11-23",
+          "checkedAt": "2026-11-24",
+          "metricsSource": "https://imabazu.com/food/2026-11-24-am/#p-2124682508096921777",
+          "likes": 2877,
+          "reposts": 169,
+          "impressions": 35784
+        }
+      ]
+    },
+    {
+      "id": "ramen-jiro-sendai2",
+      "name": "ラーメン二郎 仙台2",
+      "prefecture": "宮城県",
+      "area": "仙台",
+      "category": "ラーメン",
+      "dish": "小ラーメン",
+      "summary": "仙台2店への初訪問を記録した投稿。小ラーメンにキムチなどを追加しています。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/yunaezurikokf/status/2124878276133007865",
+          "date": "2026-11-23",
+          "checkedAt": null,
+          "metricsSource": null,
+          "likes": null,
+          "reposts": null,
+          "impressions": null
+        }
+      ]
+    },
+    {
+      "id": "tanto-kameido",
+      "name": "牛タン食べ放題 たんと",
+      "prefecture": "東京都",
+      "area": "亀戸",
+      "category": "焼肉",
+      "dish": "牛タン食べ放題",
+      "summary": "亀戸で牛タン食べ放題を利用した投稿。料金や対象条件は店舗で確認してください。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/GyokusaiS/status/2124836123797291339",
+          "date": "2026-11-23",
+          "checkedAt": "2026-11-24",
+          "metricsSource": "https://imabazu.com/food/2026-11-24-pm/#p-2124836123797291339",
+          "likes": 1315,
+          "reposts": 129,
+          "impressions": 612410
+        }
+      ]
+    },
+    {
+      "id": "cafe-fave-sapporo",
+      "name": "cafe fave",
+      "prefecture": "北海道",
+      "area": "札幌",
+      "category": "カフェ",
+      "dish": "色を選べるケーキとドリンク",
+      "summary": "ケーキやドリンクを好きな色にそろえて楽しめる札幌のカフェとして投稿されました。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/toki_pen8611/status/2124480680709210503",
+          "date": "2026-11-22",
+          "checkedAt": "2026-11-23",
+          "metricsSource": "https://imabazu.com/food/2026-11-23-am/#p-2124480680709210503",
+          "likes": 1188,
+          "reposts": 329,
+          "impressions": 50633
+        }
+      ]
+    },
+    {
+      "id": "ikedaya-takadanobaba",
+      "name": "ラーメン池田屋 東京高田馬場店",
+      "prefecture": "東京都",
+      "area": "高田馬場",
+      "category": "ラーメン",
+      "dish": "汁無し",
+      "summary": "高田馬場店で汁無しを食べた投稿です。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/gori_guerri_san/status/2124330246401098074",
+          "date": "2026-11-22",
+          "checkedAt": "2026-11-23",
+          "metricsSource": "https://imabazu.com/food/2026-11-23-pm/#p-2124330246401098074",
+          "likes": 2468,
+          "reposts": 126,
+          "impressions": 183365
+        }
+      ]
+    },
+    {
+      "id": "kome-to-mitsu",
+      "name": "米と蜜",
+      "prefecture": "大阪府",
+      "area": "本町",
+      "category": "定食",
+      "dish": "おにぎり",
+      "summary": "大阪・本町のおにぎりの店。投稿ではおにぎりのおかわりを楽しんだ体験が紹介されています。",
+      "address": null,
+      "official": "https://prtimes.jp/main/html/rd/p/000000001.000144073.html",
+      "posts": [
+        {
+          "url": "https://x.com/komugishikairan/status/2124477321788981324",
+          "date": "2026-11-22",
+          "checkedAt": "2026-11-23",
+          "metricsSource": "https://imabazu.com/food/2026-11-23-am/#p-2124477321788981324",
+          "likes": 1099,
+          "reposts": 77,
+          "impressions": 55986
+        }
+      ]
+    },
+    {
+      "id": "onodera-hareza-ikebukuro",
+      "name": "廻転鮨 銀座おのでら ハレザ池袋店",
+      "prefecture": "東京都",
+      "area": "池袋",
+      "category": "寿司",
+      "dish": "回転寿司",
+      "summary": "回転寿司の日にハレザ池袋店を訪れた投稿。待ち時間は当日の状況を確認してください。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/369edo3/status/2124389486880796797",
+          "date": "2026-11-22",
+          "checkedAt": null,
+          "metricsSource": null,
+          "likes": null,
+          "reposts": null,
+          "impressions": null
+        }
+      ]
+    },
+    {
+      "id": "peacock-alley-osaka",
+      "name": "ピーコック・アレー",
+      "prefecture": "大阪府",
+      "area": "梅田",
+      "category": "カフェ",
+      "dish": "季節のガトーとトリュフポテト",
+      "summary": "グラングリーン大阪のホテルラウンジで、季節のお菓子とポテトを紹介した投稿です。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/s23cms/status/2124292936880025959",
+          "date": "2026-11-22",
+          "checkedAt": null,
+          "metricsSource": null,
+          "likes": null,
+          "reposts": null,
+          "impressions": null
+        }
+      ]
+    },
+    {
+      "id": "shishimaru-nagoya",
+      "name": "麺家獅子丸",
+      "prefecture": "愛知県",
+      "area": "名古屋駅周辺",
+      "category": "ラーメン",
+      "dish": "牡蠣と発酵レモンバターのぱいたんらぁめん",
+      "summary": "11月限定として紹介された、牡蠣とレモンバターを使う白湯ラーメンです。現在の提供は来店前に確認を。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/etsubaki87/status/2124470142101029093",
+          "date": "2026-11-22",
+          "checkedAt": null,
+          "metricsSource": null,
+          "likes": null,
+          "reposts": null,
+          "impressions": null
+        }
+      ]
+    },
+    {
+      "id": "suzuki-yoyogi",
+      "name": "元祖スタミナ満点らーめん すず鬼 新宿代々木店",
+      "prefecture": "東京都",
+      "area": "代々木",
+      "category": "ラーメン",
+      "dish": "辛いスタ満セット",
+      "summary": "SUSURUさんが代々木店で「辛いスタ満セット」を食べた投稿です。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/susuru_tv/status/2124340398042886572",
+          "date": "2026-11-22",
+          "checkedAt": "2026-11-23",
+          "metricsSource": "https://imabazu.com/food/2026-11-23-pm/#p-2124340398042886572",
+          "likes": 3501,
+          "reposts": 194,
+          "impressions": 206541
+        }
+      ]
+    },
+    {
+      "id": "bikkuritei-akasaka",
+      "name": "びっくり亭本家 赤坂店",
+      "prefecture": "福岡県",
+      "area": "福岡・赤坂",
+      "category": "鉄板焼き",
+      "dish": "焼肉と辛味噌",
+      "summary": "福岡の赤坂でびっくり亭に寄り、鉄板焼きと辛味噌を楽しんだ投稿です。",
+      "address": "福岡県福岡市中央区大名2-12-17",
+      "official": "https://www.bikkuritei-honke.com/",
+      "posts": [
+        {
+          "url": "https://x.com/safate_king/status/2124147664447258936",
+          "date": "2026-11-21",
+          "checkedAt": null,
+          "metricsSource": null,
+          "likes": null,
+          "reposts": null,
+          "impressions": null
+        }
+      ]
+    },
+    {
+      "id": "imperial-viking-sal",
+      "name": "インペリアルバイキング サール",
+      "prefecture": "東京都",
+      "area": "日比谷",
+      "category": "ビュッフェ",
+      "dish": "ホテルのビュッフェ",
+      "summary": "帝国ホテルのビュッフェを訪れた体験レポートです。",
+      "address": null,
+      "official": "https://www.imperialhotel.co.jp/tokyo/restaurant/sal",
+      "posts": [
+        {
+          "url": "https://x.com/RocketNews24/status/2123974253653426341",
+          "date": "2026-11-21",
+          "checkedAt": "2026-11-22",
+          "metricsSource": "https://imabazu.com/food/2026-11-22-am/#p-2123974253653426341",
+          "likes": 783,
+          "reposts": 118,
+          "impressions": 111639
+        }
+      ]
+    },
+    {
+      "id": "mood-shinokubo",
+      "name": "MOO:D",
+      "prefecture": "東京都",
+      "area": "新大久保",
+      "category": "カフェ",
+      "dish": "ショートケーキとホットチョコレート",
+      "summary": "新大久保のカフェ。クリスマス時季のケーキとホットチョコレートが紹介されました。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/_suimin_zzz/status/2124046549336670669",
+          "date": "2026-11-21",
+          "checkedAt": "2026-11-22",
+          "metricsSource": "https://imabazu.com/food/2026-11-22-pm/#p-2124046549336670669",
+          "likes": 1019,
+          "reposts": 125,
+          "impressions": 50366
+        }
+      ]
+    },
+    {
+      "id": "sheraton-miyako-tokyo",
+      "name": "シェラトン都ホテル東京",
+      "prefecture": "東京都",
+      "area": "白金台",
+      "category": "カフェ",
+      "dish": "ピアノをかたどったケーキ",
+      "summary": "白金台のホテルでケーキと紅茶を楽しんだ投稿。デザートの提供有無は来店前に確認を。",
+      "address": null,
+      "official": "https://www.miyakohotels.ne.jp/tokyo/",
+      "posts": [
+        {
+          "url": "https://x.com/aau1to3/status/2124133907125899410",
+          "date": "2026-11-21",
+          "checkedAt": "2026-11-22",
+          "metricsSource": "https://imabazu.com/food/2026-11-22-am/#p-2124133907125899410",
+          "likes": 1413,
+          "reposts": 256,
+          "impressions": 45306
+        }
+      ]
+    },
+    {
+      "id": "bambi-coffee",
+      "name": "Bambi coffee",
+      "prefecture": "東京都",
+      "area": "新大久保",
+      "category": "カフェ",
+      "dish": "クリスマスのカフェメニュー",
+      "summary": "新大久保にあるカフェを、クリスマス時季の立ち寄り先として紹介した投稿です。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/hono_21_/status/2123450421532651562",
+          "date": "2026-11-20",
+          "checkedAt": "2026-11-21",
+          "metricsSource": "https://imabazu.com/food/2026-11-21-am/#p-2123450421532651562",
+          "likes": 1847,
+          "reposts": 103,
+          "impressions": 58568
+        }
+      ]
+    },
+    {
+      "id": "cafe-aalt-marunouchi",
+      "name": "CAFE AALTO 新丸ビル",
+      "prefecture": "東京都",
+      "area": "丸の内",
+      "category": "カフェ",
+      "dish": "サーモンスープとシナモンロール",
+      "summary": "丸の内でフィンランドのカフェ文化に触れられる一軒。投稿はサーモンスープとシナモンロールを紹介しています。",
+      "address": "東京都千代田区丸の内1-5-1 新丸ビル4F Spiral Garden内",
+      "official": "https://www.marunouchi.com/tenants/20065/",
+      "posts": [
+        {
+          "url": "https://x.com/noriko_uwotani/status/2123706488640393425",
+          "date": "2026-11-20",
+          "checkedAt": "2026-11-21",
+          "metricsSource": "https://imabazu.com/food/2026-11-21-am/#p-2123706488640393425",
+          "likes": 4744,
+          "reposts": 561,
+          "impressions": 201592
+        }
+      ]
+    },
+    {
+      "id": "menya-tsururu-ashikaga",
+      "name": "麺屋 つるる",
+      "prefecture": "栃木県",
+      "area": "足利",
+      "category": "ラーメン",
+      "dish": "つるちゃんラーメン",
+      "summary": "足利のラーメン店で、数量限定メニューを味付玉子トッピングで楽しんだ投稿です。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/romeo_iocifalla/status/2123611086767399011",
+          "date": "2026-11-20",
+          "checkedAt": "2026-11-21",
+          "metricsSource": "https://imabazu.com/food/2026-11-21-am/#p-2123611086767399011",
+          "likes": 557,
+          "reposts": 270,
+          "impressions": 3562
+        }
+      ]
+    },
+    {
+      "id": "nofuji-sapporo",
+      "name": "NOFUJI",
+      "prefecture": "北海道",
+      "area": "札幌",
+      "category": "ラーメン",
+      "dish": "塩だれのラーメン",
+      "summary": "雪の日の札幌でラーメンを楽しんだ投稿。限定メニューの有無は店舗の案内をご確認ください。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/3river01/status/2123386808600068374",
+          "date": "2026-11-19",
+          "checkedAt": null,
+          "metricsSource": null,
+          "likes": null,
+          "reposts": null,
+          "impressions": null
+        }
+      ]
+    },
+    {
+      "id": "pattapata",
+      "name": "らーめん ぱったぱた",
+      "prefecture": "東京都",
+      "area": "西国立",
+      "category": "ラーメン",
+      "dish": "担々麺",
+      "summary": "担々麺とライスを組み合わせた投稿。提供中のメニューは来店前にご確認ください。",
+      "address": "東京都立川市羽衣町2-45-11",
+      "official": "https://pattapata.jp/access/",
+      "posts": [
+        {
+          "url": "https://x.com/boys_life_tetsu/status/2123336061963370992",
+          "date": "2026-11-19",
+          "checkedAt": "2026-11-20",
+          "metricsSource": "https://imabazu.com/food/2026-11-20-pm/#p-2123336061963370992",
+          "likes": 1067,
+          "reposts": 59,
+          "impressions": 3974
+        }
+      ]
+    },
+    {
+      "id": "shinpachi-kamiyacho",
+      "name": "しんぱち食堂 神谷町店",
+      "prefecture": "東京都",
+      "area": "神谷町",
+      "category": "定食",
+      "dish": "焼き魚の定食",
+      "summary": "神谷町店で焼き魚や小鉢を楽しんだ投稿。店内の個室についても触れています。",
+      "address": null,
+      "official": "https://www.shinpachi-shokudo.com/",
+      "posts": [
+        {
+          "url": "https://x.com/carcassonnew/status/2123267437152071884",
+          "date": "2026-11-19",
+          "checkedAt": "2026-11-20",
+          "metricsSource": "https://imabazu.com/food/2026-11-20-am/#p-2123267437152071884",
+          "likes": 2385,
+          "reposts": 248,
+          "impressions": 259384
+        }
+      ]
+    },
+    {
+      "id": "waizu-kanda",
+      "name": "神田ラーメン わいず",
+      "prefecture": "東京都",
+      "area": "神田",
+      "category": "ラーメン",
+      "dish": "のり玉チャーシューメン",
+      "summary": "神田で、のりと味玉を添えたチャーシューメンを食べた投稿です。",
+      "address": null,
+      "official": "https://kandaramen-waizu.jp/store",
+      "posts": [
+        {
+          "url": "https://x.com/ramen_shururu/status/2123238603925135401",
+          "date": "2026-11-19",
+          "checkedAt": "2026-11-20",
+          "metricsSource": "https://imabazu.com/food/2026-11-20-am/#p-2123238603925135401",
+          "likes": 500,
+          "reposts": 48,
+          "impressions": 12920
+        }
+      ]
+    },
+    {
+      "id": "gyutan-lemon-shibuya",
+      "name": "牛たんの檸檬 渋谷店",
+      "prefecture": "東京都",
+      "area": "渋谷",
+      "category": "牛たん",
+      "dish": "牛たんといくら丼",
+      "summary": "渋谷店で牛たんと追加のいくら丼を体験した投稿です。提供条件は店舗でご確認ください。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/4uxuaqO/status/2123007044861194450",
+          "date": "2026-11-18",
+          "checkedAt": "2026-11-19",
+          "metricsSource": "https://imabazu.com/food/2026-11-19-am/#p-2123007044861194450",
+          "likes": 1200,
+          "reposts": 141,
+          "impressions": 57107
+        }
+      ]
+    },
+    {
+      "id": "menya-gen-saitama",
+      "name": "麺家 玄",
+      "prefecture": "埼玉県",
+      "area": "さいたま新都心",
+      "category": "ラーメン",
+      "dish": "家系ラーメン",
+      "summary": "以前の店名「麺家 紫極」から「麺家 玄」に変わったことを伝える投稿です。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/gurume_saitama/status/2122939044078452823",
+          "date": "2026-11-18",
+          "checkedAt": "2026-11-19",
+          "metricsSource": "https://imabazu.com/food/2026-11-19-am/#p-2122939044078452823",
+          "likes": 1385,
+          "reposts": 268,
+          "impressions": 148170
+        }
+      ]
+    },
+    {
+      "id": "ramen-jiro-mita",
+      "name": "ラーメン二郎 三田本店",
+      "prefecture": "東京都",
+      "area": "三田",
+      "category": "ラーメン",
+      "dish": "大ラーメン",
+      "summary": "三田本店で朝に大ラーメンを食べた投稿です。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/tako_ramen22/status/2122816160693719048",
+          "date": "2026-11-18",
+          "checkedAt": "2026-11-19",
+          "metricsSource": "https://imabazu.com/food/2026-11-19-am/#p-2122816160693719048",
+          "likes": 1714,
+          "reposts": 90,
+          "impressions": 116139
+        }
+      ]
+    },
+    {
+      "id": "ramen-korekore-esaka",
+      "name": "らーめん これこれ",
+      "prefecture": "大阪府",
+      "area": "江坂",
+      "category": "ラーメン",
+      "dish": "これこれ（黒しょうゆ）",
+      "summary": "江坂で黒しょうゆの一杯を食べた投稿。ソーキと大きなチャーシューが紹介されています。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/menshofukushima/status/2122983739823411353",
+          "date": "2026-11-18",
+          "checkedAt": null,
+          "metricsSource": null,
+          "likes": null,
+          "reposts": null,
+          "impressions": null
+        }
+      ]
+    },
+    {
+      "id": "udongura-fujitaya",
+      "name": "うどん蔵 ふじたや",
+      "prefecture": "大阪府",
+      "area": "岸和田",
+      "category": "うどん",
+      "dish": "とりちく天カレーうどん",
+      "summary": "鶏天とちくわ天を別添えで楽しむカレーうどんを紹介した投稿です。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/lee_otokage/status/2123035272002884062",
+          "date": "2026-11-18",
+          "checkedAt": null,
+          "metricsSource": null,
+          "likes": null,
+          "reposts": null,
+          "impressions": null
+        }
+      ]
+    },
+    {
+      "id": "yakiniku-steak-iwai",
+      "name": "YAKINIKU STEAK IWAI",
+      "prefecture": "京都府",
+      "area": "京都市",
+      "category": "ステーキ",
+      "dish": "神戸牛サーロインステーキ",
+      "summary": "サーロインとリブロースのステーキを楽しんだ投稿です。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/charlie_tamura/status/2122786010983723402",
+          "date": "2026-11-18",
+          "checkedAt": null,
+          "metricsSource": null,
+          "likes": null,
+          "reposts": null,
+          "impressions": null
+        }
+      ]
+    },
+    {
+      "id": "bar-panorama-ikebukuro",
+      "name": "BAR PANORAMA",
+      "prefecture": "東京都",
+      "area": "池袋",
+      "category": "カフェ・バー",
+      "dish": "夜景とカフェ・バー",
+      "summary": "池袋のカフェ・バー。天井の演出や窓からの夜景とともに食事を楽しむ店として紹介されました。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/3bro_lzlb/status/2122669611271491650",
+          "date": "2026-11-17",
+          "checkedAt": "2026-11-18",
+          "metricsSource": "https://imabazu.com/food/2026-11-18-am/#p-2122669611271491650",
+          "likes": 1791,
+          "reposts": 363,
+          "impressions": 83422
+        }
+      ]
+    },
+    {
+      "id": "cafe-five-chiba",
+      "name": "café Five",
+      "prefecture": "千葉県",
+      "area": "新検見川",
+      "category": "カフェ",
+      "dish": "アンティークカフェ",
+      "summary": "千葉のアンティーク調のカフェを訪ねた投稿です。",
+      "address": "千葉県千葉市花見川区浪花町16-7",
+      "official": "https://cafe-five.shopinfo.jp/",
+      "posts": [
+        {
+          "url": "https://x.com/k7ro_25/status/2122610804289909091",
+          "date": "2026-11-17",
+          "checkedAt": "2026-11-18",
+          "metricsSource": "https://imabazu.com/food/2026-11-18-am/#p-2122610804289909091",
+          "likes": 1585,
+          "reposts": 181,
+          "impressions": 41434
+        }
+      ]
+    },
+    {
+      "id": "felice-domani-nakameguro",
+      "name": "felice domani nakameguro",
+      "prefecture": "東京都",
+      "area": "中目黒",
+      "category": "カフェ",
+      "dish": "いちごのクリスマスメニュー",
+      "summary": "中目黒のカフェ・バー。いちごを使った季節メニューを楽しんだ投稿です。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/salt_miz/status/2122588373546353039",
+          "date": "2026-11-17",
+          "checkedAt": "2026-11-18",
+          "metricsSource": "https://imabazu.com/food/2026-11-18-am/#p-2122588373546353039",
+          "likes": 1073,
+          "reposts": 105,
+          "impressions": 33950
+        }
+      ]
+    },
+    {
+      "id": "gyushin-osaka",
+      "name": "焼肉ホルモン牛真",
+      "prefecture": "大阪府",
+      "area": "住之江",
+      "category": "焼肉",
+      "dish": "ハラミランチ",
+      "summary": "大阪市住之江区でハラミと小鉢を楽しんだランチの投稿です。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/bigusuta/status/2122560621623574609",
+          "date": "2026-11-17",
+          "checkedAt": null,
+          "metricsSource": null,
+          "likes": null,
+          "reposts": null,
+          "impressions": null
+        }
+      ]
+    },
+    {
+      "id": "matsumoto-shokudo-umeda",
+      "name": "松本食堂",
+      "prefecture": "大阪府",
+      "area": "西梅田",
+      "category": "ラーメン",
+      "dish": "高知の鍋焼きラーメン",
+      "summary": "西梅田で高知の鍋焼きラーメンを食べた投稿。土鍋のラーメンと牛すき丼の組み合わせが紹介されました。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/GourmetSCRAP/status/2122641179242303910",
+          "date": "2026-11-17",
+          "checkedAt": "2026-11-18",
+          "metricsSource": "https://imabazu.com/food/2026-11-18-am/#p-2122641179242303910",
+          "likes": 1897,
+          "reposts": 271,
+          "impressions": 119514
+        }
+      ]
+    },
+    {
+      "id": "ramen-billy-yodobashi",
+      "name": "ラーメン☆ビリー 仙台ヨドバシ店",
+      "prefecture": "宮城県",
+      "area": "仙台駅東口",
+      "category": "ラーメン",
+      "dish": "豚ラーメン",
+      "summary": "仙台ヨドバシ店で豚ラーメンを食べた投稿。麺やチャーシューについても触れています。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/MoNo20886326/status/2122618832057676269",
+          "date": "2026-11-17",
+          "checkedAt": null,
+          "metricsSource": null,
+          "likes": null,
+          "reposts": null,
+          "impressions": null
+        }
+      ]
+    },
+    {
+      "id": "cafe-yolmu-harajuku",
+      "name": "cafe yolmu",
+      "prefecture": "東京都",
+      "area": "原宿",
+      "category": "カフェ",
+      "dish": "クリスマスのケーキセット",
+      "summary": "原宿のカフェでクリスマス時季のケーキセットを楽しんだ投稿です。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/_melty7l/status/2122177961302597891",
+          "date": "2026-11-16",
+          "checkedAt": "2026-11-17",
+          "metricsSource": "https://imabazu.com/food/2026-11-17-am/#p-2122177961302597891",
+          "likes": 1181,
+          "reposts": 143,
+          "impressions": 57487
+        }
+      ]
+    },
+    {
+      "id": "laduree-shinmarunouchi",
+      "name": "ラデュレ 新丸ビル店",
+      "prefecture": "東京都",
+      "area": "丸の内",
+      "category": "カフェ",
+      "dish": "マカロン・スイーツ",
+      "summary": "新丸ビルのカフェを開店日に訪れた投稿。スイーツとランチの両方がある点に触れています。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/211nyan_/status/2122279108046663979",
+          "date": "2026-11-16",
+          "checkedAt": "2026-11-17",
+          "metricsSource": "https://imabazu.com/food/2026-11-17-am/#p-2122279108046663979",
+          "likes": 1158,
+          "reposts": 454,
+          "impressions": 65394
+        }
+      ]
+    },
+    {
+      "id": "kintaro-okinawa-soba",
+      "name": "沖縄そば金太郎",
+      "prefecture": "沖縄県",
+      "area": "南城・玉城",
+      "category": "沖縄そば",
+      "dish": "南二郎",
+      "summary": "南城市の沖縄そば店で「南二郎」を食べた投稿です。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/NekZima/status/2121850796514116008",
+          "date": "2026-11-15",
+          "checkedAt": null,
+          "metricsSource": null,
+          "likes": null,
+          "reposts": null,
+          "impressions": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+name: Publish Buzz Gourmet
+on:
+  push:
+    branches: [main]
+    paths: [public/**, scripts/**, .github/workflows/publish.yml]
+  schedule:
+    - cron: '45 23 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: buzz-gourmet-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: node --test scripts/feed.test.mjs
+      - name: Check X and save the last successful feed
+        if: github.event_name != 'push'
+        run: |
+          node scripts/refresh.mjs
+          git add public/feed.json public/feed-status.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Update public X feed'
+            git push
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: public
+      - uses: actions/deploy-pages@v4
+        id: deployment
