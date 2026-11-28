@@ -1,9 +1,16 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { updateFeed } from './feed.mjs';
-import { readFileSync } from 'node:fs';
 
-const seed = JSON.parse(readFileSync(new URL('../public/feed.json', import.meta.url)));
+const seed = {
+  updatedAt: '2026-11-26',
+  venues: [{
+    id: 'orielle-akihabara',
+    name: 'Orielle',
+    area: '秋葉原',
+    posts: [{ date: '2026-11-26', url: 'https://x.com/sakazakitokyo/status/2124812199910596633' }],
+  }],
+};
 const now = Date.parse('2026-11-28T03:00:00Z');
 const post = 'https://x.com/PancakesToshi/status/2126149657730691106';
 const index = '<title>グルメのバズランキング</title><li class="card has-video" '
