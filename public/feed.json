@@ -291,6 +291,16 @@
           "likes": 2155,
           "reposts": 174,
           "impressions": 196621
+        },
+        {
+          "url": "https://x.com/4uk35u7AyC64176/status/2054042583509438698",
+          "date": "2026-05-12",
+          "likes": null,
+          "reposts": null,
+          "impressions": null,
+          "checkedAt": null,
+          "metricsSource": null,
+          "foodPhoto": true
         }
       ]
     },
@@ -1257,6 +1267,16 @@
           "likes": 1585,
           "reposts": 181,
           "impressions": 41434
+        },
+        {
+          "url": "https://x.com/hatosabuko/status/1757861838992396395",
+          "date": "2024-02-15",
+          "likes": null,
+          "reposts": null,
+          "impressions": null,
+          "checkedAt": null,
+          "metricsSource": null,
+          "foodPhoto": true
         }
       ]
     },
