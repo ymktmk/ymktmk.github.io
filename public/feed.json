@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "venues": [
+    {
+      "id": "felice-domani-nakameguro",
+      "name": "felice domani nakameguro",
+      "prefecture": "東京都",
+      "area": "中目黒",
+      "category": "カフェ",
+      "dish": "いちごのクリスマスメニュー",
+      "summary": "中目黒のカフェ・バー。いちごを使った季節メニューを楽しんだ投稿です。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/s2ql7y/status/2126537333457727520",
+          "date": "2026-11-28",
+          "likes": null,
+          "reposts": null,
+          "impressions": null,
+          "checkedAt": null,
+          "metricsSource": null
+        },
+        {
+          "url": "https://x.com/salt_miz/status/2122588373546353039",
+          "date": "2026-11-17",
+          "checkedAt": "2026-11-18",
+          "metricsSource": "https://imabazu.com/food/2026-11-18-am/#p-2122588373546353039",
+          "likes": 1073,
+          "reposts": 105,
+          "impressions": 33950,
+          "foodPhoto": true
+        }
+      ]
+    },
     {
       "id": "aoshima-miyauchi",
       "name": "青島食堂 宮内店",
@@ -1276,29 +1308,6 @@
           "impressions": null,
           "checkedAt": null,
           "metricsSource": null,
-          "foodPhoto": true
-        }
-      ]
-    },
-    {
-      "id": "felice-domani-nakameguro",
-      "name": "felice domani nakameguro",
-      "prefecture": "東京都",
-      "area": "中目黒",
-      "category": "カフェ",
-      "dish": "いちごのクリスマスメニュー",
-      "summary": "中目黒のカフェ・バー。いちごを使った季節メニューを楽しんだ投稿です。",
-      "address": null,
-      "official": null,
-      "posts": [
-        {
-          "url": "https://x.com/salt_miz/status/2122588373546353039",
-          "date": "2026-11-17",
-          "checkedAt": "2026-11-18",
-          "metricsSource": "https://imabazu.com/food/2026-11-18-am/#p-2122588373546353039",
-          "likes": 1073,
-          "reposts": 105,
-          "impressions": 33950,
           "foodPhoto": true
         }
       ]
