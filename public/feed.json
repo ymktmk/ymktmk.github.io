@@ -1,6 +1,47 @@
 {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-04",
   "venues": [
+    {
+      "id": "kika-kitaikebukuro",
+      "name": "希香（kika）",
+      "prefecture": "東京都",
+      "area": "北池袋",
+      "category": "カフェ",
+      "dish": "クリスマスプレート",
+      "summary": "北池袋のカフェで提供された、季節のクリスマスプレートの投稿です。",
+      "address": null,
+      "official": null,
+      "posts": [
+        {
+          "url": "https://x.com/mofumofu_o0/status/2128073525919670425",
+          "date": "2026-12-02",
+          "likes": null,
+          "reposts": null,
+          "impressions": null,
+          "checkedAt": null,
+          "metricsSource": null
+        },
+        {
+          "url": "https://x.com/I6I6SUKIDA/status/2125507471305490753",
+          "date": "2026-11-25",
+          "checkedAt": "2026-11-26",
+          "metricsSource": "https://imabazu.com/food/2026-11-26-am/#p-2125507471305490753",
+          "likes": 1237,
+          "reposts": 244,
+          "impressions": 54178,
+          "foodPhoto": true
+        },
+        {
+          "url": "https://x.com/mocho817/status/2124131194719879366",
+          "date": "2026-11-21",
+          "checkedAt": "2026-11-22",
+          "metricsSource": "https://imabazu.com/food/2026-11-22-pm/#p-2124131194719879366",
+          "likes": 1659,
+          "reposts": 319,
+          "impressions": 86414
+        }
+      ]
+    },
     {
       "id": "felice-domani-nakameguro",
       "name": "felice domani nakameguro",
@@ -379,38 +420,6 @@
           "reposts": 376,
           "impressions": 188253,
           "foodPhoto": true
-        }
-      ]
-    },
-    {
-      "id": "kika-kitaikebukuro",
-      "name": "希香（kika）",
-      "prefecture": "東京都",
-      "area": "北池袋",
-      "category": "カフェ",
-      "dish": "クリスマスプレート",
-      "summary": "北池袋のカフェで提供された、季節のクリスマスプレートの投稿です。",
-      "address": null,
-      "official": null,
-      "posts": [
-        {
-          "url": "https://x.com/I6I6SUKIDA/status/2125507471305490753",
-          "date": "2026-11-25",
-          "checkedAt": "2026-11-26",
-          "metricsSource": "https://imabazu.com/food/2026-11-26-am/#p-2125507471305490753",
-          "likes": 1237,
-          "reposts": 244,
-          "impressions": 54178,
-          "foodPhoto": true
-        },
-        {
-          "url": "https://x.com/mocho817/status/2124131194719879366",
-          "date": "2026-11-21",
-          "checkedAt": "2026-11-22",
-          "metricsSource": "https://imabazu.com/food/2026-11-22-pm/#p-2124131194719879366",
-          "likes": 1659,
-          "reposts": 319,
-          "impressions": 86414
         }
       ]
     },
