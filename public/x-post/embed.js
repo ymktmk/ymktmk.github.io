@@ -2,28 +2,15 @@ const status = document.getElementById('status');
 const fallback = document.getElementById('fallback');
 const params = new URLSearchParams(window.location.search);
 const postId = params.get('id') ?? '';
-const compact = params.get('view') === 'card';
 
-if (compact) {
-  const main = document.querySelector('main');
-  const post = document.getElementById('post');
-  document.documentElement.classList.add('venue-card');
-  const fit = () => {
-    const scale = Math.min(1, main.clientWidth / 250);
-    post.style.transform = 'scale(' + scale + ')';
-    post.style.marginBottom = (post.offsetHeight * (scale - 1)) + 'px';
-  };
-  new ResizeObserver(fit).observe(post);
-  window.addEventListener('resize', fit);
-  fit();
-}
-
-if (!/^\d{15,22}$/.test(postId)) {
+if (params.get('view') === 'card') {
+  status.textContent = '掲載写真なし';
+} else if (!/^\d{15,22}$/.test(postId)) {
   status.textContent = '元投稿が見つかりませんでした。';
 } else {
   document.getElementById('original').href = 'https://x.com/i/web/status/' + postId;
   const showUnavailable = () => {
-    status.textContent = compact ? '料理写真を表示できません' : 'Xの埋め込みを表示できませんでした。';
+    status.textContent = 'Xの埋め込みを表示できませんでした。';
     fallback.hidden = false;
   };
   const timeout = window.setTimeout(showUnavailable, 12_000);
@@ -43,7 +30,7 @@ if (!/^\d{15,22}$/.test(postId)) {
           dnt: true,
           lang: 'ja',
           theme: 'light',
-          width: compact ? 250 : 550,
+          width: 550,
         });
         if (!post) {
           showUnavailable();
