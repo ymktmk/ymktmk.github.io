@@ -8,3 +8,8 @@
 body { margin: 0; }
 main { margin: 0 auto; max-width: 550px; padding: 0 12px; }
 a { color: #a13420; text-underline-offset: 0.2em; }
+
+.venue-card { background: #f3f4f5; }
+.venue-card main { padding: 0; max-width: none; display: flow-root; }
+.venue-card #post { width: var(--post-width, 250px); zoom: var(--post-scale, 1); }
+.venue-card #status, .venue-card #fallback { margin: 12px 8px; font-size: 13px; }
