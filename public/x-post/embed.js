@@ -5,15 +5,17 @@ const postId = params.get('id') ?? '';
 const compact = params.get('view') === 'card';
 
 if (compact) {
+  const main = document.querySelector('main');
+  const post = document.getElementById('post');
   document.documentElement.classList.add('venue-card');
   const fit = () => {
-    const width = Math.min(550, Math.max(250, document.documentElement.clientWidth));
-    const scale = document.documentElement.clientWidth / width;
-    document.documentElement.style.setProperty('--post-width', width + 'px');
-    document.documentElement.style.setProperty('--post-scale', scale);
+    const scale = Math.min(1, main.clientWidth / 250);
+    post.style.transform = 'scale(' + scale + ')';
+    post.style.marginBottom = (post.offsetHeight * (scale - 1)) + 'px';
   };
-  fit();
+  new ResizeObserver(fit).observe(post);
   window.addEventListener('resize', fit);
+  fit();
 }
 
 if (!/^\d{15,22}$/.test(postId)) {
@@ -41,7 +43,7 @@ if (!/^\d{15,22}$/.test(postId)) {
           dnt: true,
           lang: 'ja',
           theme: 'light',
-          width: compact ? Math.min(550, Math.max(250, document.documentElement.clientWidth)) : 550,
+          width: compact ? 250 : 550,
         });
         if (!post) {
           showUnavailable();

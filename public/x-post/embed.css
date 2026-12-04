@@ -11,5 +11,5 @@ a { color: #a13420; text-underline-offset: 0.2em; }
 
 .venue-card { background: #f3f4f5; }
 .venue-card main { padding: 0; max-width: none; display: flow-root; }
-.venue-card #post { width: var(--post-width, 250px); zoom: var(--post-scale, 1); }
+.venue-card #post { width: 250px; transform-origin: top left; }
 .venue-card #status, .venue-card #fallback { margin: 12px 8px; font-size: 13px; }
